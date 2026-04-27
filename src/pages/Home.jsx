@@ -16,6 +16,7 @@ export default function Home() {
       >
         Go to About
       </button>
+
       <Link to="/about">Go to About</Link>
     </div>
   );
